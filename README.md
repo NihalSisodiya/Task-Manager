@@ -116,7 +116,3 @@ The REST API handles all CRUD operations. Base URL: `http://localhost:5000/api/t
 - **Manual Tests**: Refer to the included test cases (e.g., add tasks, filter, edit/delete). Use Postman for API testing.
 - Example tasks are provided in the project for quick testing.
 
-## License
-This project is for educational purposes. Feel free to use and modify.
-
-For issues or questions, open a GitHub issue or contact the maintainer.
