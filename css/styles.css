@@ -1,0 +1,6 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+.card { transition: transform 0.2s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+.status-pending { color: #ffc107; }
+.status-in-progress { color: #007bff; }
+.status-completed { color: #28a745; }
